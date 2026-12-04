@@ -160,9 +160,3 @@ Visit the [Issues](https://github.com/T3GB/TWinAll/issues) page to submit feedba
 
 ---
 
-
-[![GitHub](https://img.shields.io/badge/GitHub-T3GB-181717?style=for-the-badge&logo=github)](https://github.com/T3GB)
-![Discord](https://img.shields.io/badge/Discord-tb3e-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-
-
----
