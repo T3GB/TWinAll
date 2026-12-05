@@ -146,17 +146,3 @@ Shader cache cleanup may temporarily affect gaming performance while shaders are
 Found a bug or have a feature suggestion?
 
 Visit the [Issues](https://github.com/T3GB/TWinAll/issues) page to submit feedback.
-
-## Developer
-
-<div align="center">
-
-
-
-[![GitHub](https://img.shields.io/badge/GitHub-T3GB-181717?style=for-the-badge&logo=github)](https://github.com/T3GB)
-![Discord](https://img.shields.io/badge/Discord-tb3e-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-
-
-
----
-
