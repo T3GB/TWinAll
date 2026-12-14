@@ -7,12 +7,13 @@
 
 ## Downloads
 
-Choose one installer for **Windows x64**. TWinAll includes media tools. TMedia runs independently if you only need the media workspace.
+Download the apps you need for **Windows x64**. TWinAll includes media tools. TMedia runs independently if you only need the media workspace.
 
 | Windows app | What you get | Installer |
 | --- | --- | --- |
-| **TWinAll v5.1.8** | Full suite with system monitoring, maintenance, shortcuts and media tools | [Download TWinAll · 78.4 MB](https://github.com/T3GB/TWinAll/releases/download/v5.1.8/TWinAll-Setup.exe) |
-| **TMedia v1.1.0** | Standalone media tools with yt-dlp, Deno, FFmpeg and ffprobe included | [Download TMedia · 141 MB](https://github.com/T3GB/TWinAll/releases/download/v5.1.8/TMedia-Setup-v1.1.0.exe) |
+| **TWinAll v5.1.9** | Full suite with system monitoring, maintenance, shortcuts and media tools | [Download TWinAll · 77.6 MB](https://github.com/T3GB/TWinAll/releases/download/v5.1.9/TWinAll-Setup.exe) |
+| **TMedia v1.1.0** | Standalone media tools with yt-dlp, Deno, FFmpeg and ffprobe included | [Download TMedia · 141 MB](https://github.com/T3GB/TWinAll/releases/download/v5.1.9/TMedia-Setup-v1.1.0.exe) |
+| **TRemote V1** | Control your PC from a phone browser, view the screen and transfer files | [Download TRemote · 3.8 MB](https://github.com/T3GB/TWinAll/releases/download/v5.1.9/TRemote-Setup.exe) |
 
 Close the app before updating. Run the downloaded `.exe` and follow the setup instructions.
 
