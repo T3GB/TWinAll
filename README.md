@@ -1,23 +1,37 @@
 <div align="center">
-  <img src="assets/logo.webp" width="142" alt="TWinAll helmet logo">
-  <h1>TWinAll</h1>
-  <p>Monitor your PC, manage files and edit media on Windows 11.</p>
-  <p><a href="#downloads"><strong>Downloads</strong></a> · <a href="#features">Features</a> · <a href="https://github.com/T3GB/TWinAll/releases">Release notes</a> · <a href="https://github.com/T3GB/TWinAll/issues">Report an issue</a></p>
+  <img src="assets/logo.webp" width="136" alt="TWinAll">
+  <h1>TWinAll · TRemote · TMedia</h1>
+  <p>Windows tools for managing your PC, connecting from your phone and working with media.</p>
+  <p><a href="#downloads"><strong>Downloads</strong></a> · <a href="#in-app-updates">Updates</a> · <a href="#features">Features</a> · <a href="https://github.com/T3GB/TWinAll/releases">Release history</a> · <a href="https://github.com/T3GB/TWinAll/issues">Support</a></p>
 </div>
 
 ## Downloads
 
-Download the apps you need for **Windows x64**. TWinAll includes media tools. TMedia runs independently if you only need the media workspace.
+Choose the app you need for **Windows 11 x64**. Each installer works independently.
 
-| Windows app | What you get | Installer |
+| App | What you can do | Windows installer |
 | --- | --- | --- |
-| **TWinAll v5.1.9** | Full suite with system monitoring, maintenance, shortcuts and media tools | [Download TWinAll · 77.6 MB](https://github.com/T3GB/TWinAll/releases/download/v5.1.9/TWinAll-Setup.exe) |
-| **TMedia v1.1.0** | Standalone media tools with yt-dlp, Deno, FFmpeg and ffprobe included | [Download TMedia · 141 MB](https://github.com/T3GB/TWinAll/releases/download/v5.1.9/TMedia-Setup-v1.1.0.exe) |
-| **TRemote V1** | Control your PC from a phone browser, view the screen and transfer files | [Download TRemote · 3.8 MB](https://github.com/T3GB/TWinAll/releases/download/v5.1.9/TRemote-Setup.exe) |
+| **TWinAll 5.1.10** | Monitor performance, troubleshoot Windows, organize files and use the built-in media tools. | [Download TWinAll · 78.6 MB](https://github.com/T3GB/TWinAll/releases/download/v5.1.10/TWinAll-Setup.exe) |
+| **TRemote 1.1.1** | View your PC screen, control it from a phone browser and transfer files between devices. | [Download TRemote · 4.3 MB](https://github.com/T3GB/TWinAll/releases/download/v5.1.10/TRemote-Setup.exe) |
+| **TMedia 1.1.1** | Compress video, make GIFs, edit images and download supported media without installing the full suite. | [Download TMedia · 141.3 MB](https://github.com/T3GB/TWinAll/releases/download/v5.1.10/TMedia-Setup.exe) |
 
-Close the app before updating. Run the downloaded `.exe` and follow the setup instructions.
+## In-app updates
+
+**Update checks are now available in all three apps.** If you have an older version without these controls, save your work, close the app and run its installer above once.
+
+Each app checks for new versions independently. When a signed update is available, you can review the release notes and choose whether to download it. Background downloads are optional. The app checks the installer against the signed release information and asks before opening setup.
 
 ## Features
+
+### TRemote
+
+Pair your browser using the QR code or invitation from the desktop app. Keep the invitation private. Review remembered devices and remove any device you no longer use.
+
+### TMedia
+
+Use the standalone app for media tasks or open TMedia inside TWinAll. The standalone installer includes FFmpeg, ffprobe, yt-dlp and Deno.
+
+### TWinAll
 
 | TWinAll tool | What you can do |
 | --- | --- |
