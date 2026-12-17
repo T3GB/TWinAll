@@ -12,7 +12,7 @@ Choose the app you need for **Windows 11 x64**. Each installer works independent
 | App | What you can do | Windows installer |
 | --- | --- | --- |
 | **TWinAll 5.1.10** | Monitor performance, troubleshoot Windows, organize files and use the built-in media tools. | [Download TWinAll · 78.6 MB](https://github.com/T3GB/TWinAll/releases/download/v5.1.10/TWinAll-Setup.exe) |
-| **TRemote 1.2.0** | View your PC screen, control it from a phone browser and transfer files between devices. | [Download TRemote · 4.13 MB]([https://github.com/T3GB/TWinAll/releases/download/TRemote-v1.2.0/TRemote-Setup.exe]) |
+| **TRemote 1.2.0** | View your PC screen, control it from a phone browser and transfer files between devices. | [Download TRemote · 4.13 MB](https://github.com/T3GB/TWinAll/releases/download/TRemote-v1.2.0/TRemote-Setup.exe) |
 | **TMedia 1.1.1** | Compress video, make GIFs, edit images and download supported media without installing the full suite. | [Download TMedia · 141.3 MB](https://github.com/T3GB/TWinAll/releases/download/v5.1.10/TMedia-Setup.exe) |
 
 ## In-app updates
