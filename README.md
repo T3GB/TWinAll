@@ -11,13 +11,13 @@ Choose the app you need for **Windows 11 x64**. Each installer works independent
 
 | App | What you can do | Windows installer |
 | --- | --- | --- |
-| **TWinAll 5.1.11** | Monitor performance, troubleshoot Windows, organize files and use the built-in media tools. | [Download TWinAll · 55.48 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.11/TWinAll-Setup.exe) |
+| **TWinAll 5.1.12** | Monitor performance, troubleshoot Windows, organize files and use the built-in media tools. | [Download TWinAll · 55.49 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.12/TWinAll-Setup.exe) |
 | **TRemote 1.2.1** | View your PC screen, control it from a phone browser and transfer files between devices. | [Download TRemote · 1.93 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.11/TRemote-Setup.exe) |
 | **TMedia 1.1.2** | Compress video, make GIFs, edit images and download supported media without installing the full suite. | [Download TMedia · 138.19 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.11/TMedia-Setup.exe) |
 
 ## In-app updates
 
-**Update checks are now available in all three apps.** If you have an older version without these controls, save your work, close the app and run its installer above once.
+Open **Settings** in the app you want to update. If you have an older version without these controls, save your work, close the app and run its installer above once.
 
 Each app checks for new versions independently. When a signed update is available, you can review the release notes and choose whether to download it. Background downloads are optional. The app checks the installer against the signed release information and asks before opening setup.
 
@@ -61,3 +61,20 @@ Open **Settings** to customize shortcuts, change the accent color or launch TWin
 ### Before you report a problem
 
 Include the app name, version, Windows build and steps to reproduce the issue in your [GitHub report](https://github.com/T3GB/TWinAll/issues). For missing sensor readings, include the hardware model.
+
+## Updates and verification
+
+Open **Settings** and select **Check for updates**. You can also browse the [release history](https://github.com/T3GB/TWinAll/releases).
+
+<details>
+<summary>Verify TWinAll 5.1.12 with SHA-256</summary>
+
+Run this command in PowerShell from your download folder and compare the result with the hash below.
+
+```powershell
+(Get-FileHash .\TWinAll-Setup.exe -Algorithm SHA256).Hash
+```
+
+`1a116b76c823c437f9b0e0184af1f9aaa7baaa8a339c03fb585cedbd4637f716`
+
+</details>
