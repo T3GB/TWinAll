@@ -11,9 +11,9 @@ Choose the app you need for **Windows 11 x64**. Each installer works independent
 
 | App | What you can do | Windows installer |
 | --- | --- | --- |
-| **TWinAll 5.1.12** | Monitor performance, troubleshoot Windows, organize files and use the built-in media tools. | [Download TWinAll · 55.49 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.12/TWinAll-Setup.exe) |
+| **TWinAll 5.1.15** | Monitor performance, troubleshoot Windows, organize files and use the built-in media tools. | [Download TWinAll · 137.99 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.15/TWinAll-Setup.exe) |
 | **TRemote 1.2.2** | View your PC screen, control it from a phone browser and transfer files between devices. | [Download TRemote · 1.93 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.12/TRemote-Setup.exe) |
-| **TMedia 1.1.3** | Compress video, make GIFs, edit images and download supported media without installing the full suite. | [Download TMedia · 138.20 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.12/TMedia-Setup.exe) |
+| **TMedia 1.1.6** | Compress video, make GIFs, edit images and download supported media without installing the full suite. | [Download TMedia · 138.21 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.15/TMedia-Setup.exe) |
 
 ## In-app updates
 
@@ -67,7 +67,7 @@ Include the app name, version, Windows build and steps to reproduce the issue in
 Open **Settings** and select **Check for updates**. You can also browse the [release history](https://github.com/T3GB/TWinAll/releases).
 
 <details>
-<summary>Verify TWinAll 5.1.12 with SHA-256</summary>
+<summary>Verify TWinAll 5.1.15 with SHA-256</summary>
 
 Run this command in PowerShell from your download folder and compare the result with the hash below.
 
@@ -75,6 +75,6 @@ Run this command in PowerShell from your download folder and compare the result 
 (Get-FileHash .\TWinAll-Setup.exe -Algorithm SHA256).Hash
 ```
 
-`1a116b76c823c437f9b0e0184af1f9aaa7baaa8a339c03fb585cedbd4637f716`
+`59fefb3713b0bf5fc2743fa5c0c2886c0789c49ad10f9d801368035f2e355714`
 
 </details>
