@@ -11,9 +11,9 @@ Choose the app you need for **Windows 11 x64**. Each installer works independent
 
 | App | What you can do | Windows installer |
 | --- | --- | --- |
-| **TWinAll 5.1.25** | Monitor performance, troubleshoot Windows, organize files and use the built-in media tools. | [Download TWinAll · 140.57 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.25/TWinAll-Setup.exe) |
-| **TRemote 1.2.7** | View your PC screen, control it from a phone browser and transfer files between devices. | [Download TRemote · 140.57 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.25/TRemote-Setup.exe) |
-| **TMedia 1.1.8** | Compress video, make GIFs, edit images and download supported media without installing the full suite. | [Download TMedia · 140.57 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.25/TMedia-Setup.exe) |
+| **TWinAll 5.1.26** | Monitor performance, troubleshoot Windows, organize files and use the built-in media tools. | [Download TWinAll · 140.58 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.26/TWinAll-Setup.exe) |
+| **TRemote 1.2.8** | View your PC screen, control it from a phone browser and transfer files between devices. | [Download TRemote · 140.58 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.26/TRemote-Setup.exe) |
+| **TMedia 1.1.8** | Compress video, make GIFs, edit images and download supported media without installing the full suite. | [Download TMedia · 140.58 MiB](https://github.com/T3GB/TWinAll/releases/download/v5.1.26/TMedia-Setup.exe) |
 
 ## In-app updates
 
@@ -67,7 +67,7 @@ Include the app name, version, Windows build and steps to reproduce the issue in
 Open **Settings** and select **Check for updates**. You can also browse the [release history](https://github.com/T3GB/TWinAll/releases).
 
 <details>
-<summary>Verify TWinAll 5.1.25 with SHA-256</summary>
+<summary>Verify TWinAll 5.1.26 with SHA-256</summary>
 
 Run this command in PowerShell from your download folder and compare the result with the hash below.
 
@@ -75,6 +75,6 @@ Run this command in PowerShell from your download folder and compare the result 
 (Get-FileHash .\TWinAll-Setup.exe -Algorithm SHA256).Hash
 ```
 
-`4ad6f26477275254fbb00a137f45e210ef71537888b36ee5b4e79f466597a676`
+`db86bfd3442a06de8f59972e3145d89d31d3265bd6d94298c3be3ada268eea25`
 
 </details>
